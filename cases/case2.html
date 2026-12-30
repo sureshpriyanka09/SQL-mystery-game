@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Midnight Query - Case 2</title>
+    <link rel="stylesheet" href="../style.css" />
+</head>
+
+<body data-page="case2">
+    <a href="../index.html" class="back-link">← Back to Cases</a>
+    <h1>The Midnight Query</h1>
+    <div class="subtitle">Solve mysteries through SQL investigation</div>
+
+    <div class="section-title">The Case File</div>
+    <div class="summary">
+        Sarah Chen was found unconscious in the server room at 2:47 AM. Security cameras show she accessed the building
+        at 2:15 AM using her keycard. Medical examination revealed signs of poisoning – a rare digital toxin that
+        affects those who discover certain database anomalies.<br><br>
+
+        Before losing consciousness, Sarah managed to send a cryptic message:
+        <div class="highlight">
+            "The joins reveal everything... check the timestamps... M.B. is not who they seem..."
+        </div><br />
+
+        Your mission: Use SQL queries to investigate the company database, uncover the digital conspiracy, and identify
+        the perpetrator before they strike again.
+    </div>
+
+    <div class="section-title">Database Schema</div>
+    <div class="schema-grid">
+        <div class="interactive-zoom" id="zoomBox">
+            <img src="./case2_schema.jpg" alt="Case 2 Database Schema">
+        </div>
+    </div>
+
+    <h2>Investigation Terminal</h2>
+    <textarea id="queryBox">SELECT * FROM employees;</textarea><br />
+    <button id="execute-btn">Execute Query</button>
+    <button id="reset-btn">Reset</button>
+
+    <div id="result"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/sql-wasm.js"></script>
+    <script src="../script.js"></script>
+</body>
+
+</html>
