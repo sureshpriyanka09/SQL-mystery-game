@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Digital Detective</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header>
+        <div class="title">The Digital Detective</div>
+        <div class="tagline">Solve mysteries through SQL investigation</div>
+    </header>
+
+    <main>
+        <h1>Choose Your Investigation</h1>
+        <p>Start with Case 1 and solve it to find the password to unlock Case 2</p>
+
+        <div class="cases">
+            <div class="case" data-story="story1" id="story1-card">
+                <h2>The Missing Files</h2>
+                <p>An insider threat compromised the HR database. Your mission: find who accessed the missing files.</p>
+                <!-- <span class="badge beginner">Beginner</span>
+                <span class="time">5 min</span> -->
+            </div>
+
+            <div class="case" data-story="story2">
+                <h2>The Midnight Query</h2>
+                <p>Strange queries ran past midnight from a secure terminal. Trace the origin of the intrusion.</p>
+                <!-- <span class="badge intermediate">Intermediate</span>
+                <span class="time">7 min</span> -->
+
+                <!-- Password box ONLY for this one -->
+                <div class="password-box">
+                    <input class="password-input" type="password" placeholder="Enter password" id="story2-password" />
+                    <button class="unlock-btn" id="story2-unlock-btn">Unlock</button>
+                    <div class="error-message" id="story2-error"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- <div id="blockScreen">⚠️ Please stay in fullscreen mode to continue.</div> -->
+
+    <script src="script.js"></script>
+</body>
+
+</html>
