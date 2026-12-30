@@ -1,4 +1,3 @@
-/* ===== Reset & Theme Variables ===== */
 :root {
     --bg-primary: #0b0f17;
     --bg-surface: #131a26;
@@ -9,7 +8,6 @@
     --text-primary: #e5e7eb;
     --text-muted: #94a3b8;
     --accent: #f59e0b;
-    /* Detective amber */
     --accent-hover: #fbbf24;
     --danger: #f87171;
     --success: #34d399;
@@ -36,7 +34,6 @@ body {
     line-height: 1.6;
 }
 
-/* ===== Header ===== */
 header {
     text-align: center;
     padding: 2.5rem 1.5rem 2rem;
@@ -61,7 +58,7 @@ header {
     letter-spacing: 0.03em;
 }
 
-/* ===== Main Content ===== */
+
 main {
     flex: 1;
     width: 100%;
@@ -84,7 +81,7 @@ main>p {
     font-size: 1rem;
 }
 
-/* ===== Case Cards Grid ===== */
+
 .cases {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -141,7 +138,6 @@ main>p {
     flex: 1;
 }
 
-/* Ready for when you uncomment badges & time */
 .badge {
     display: inline-block;
     width: fit-content;
@@ -173,7 +169,7 @@ main>p {
     color: var(--text-muted);
 }
 
-/* ===== Case 2 Password Box ===== */
+
 .password-box {
     margin-top: 0.75rem;
     padding-top: 1rem;
@@ -235,7 +231,7 @@ main>p {
     font-family: var(--font-mono);
 }
 
-/* ===== Optional Fullscreen Blocker ===== */
+
 #blockScreen {
     position: fixed;
     inset: 0;
@@ -251,7 +247,6 @@ main>p {
     text-align: center;
 }
 
-/* ===== Responsive ===== */
 @media (max-width: 600px) {
     main {
         padding: 2rem 1rem 3rem;
@@ -270,7 +265,7 @@ main>p {
     }
 }
 
-/* ===== Case 1 & Case 2 Page Layout ===== */
+
 body[data-page="case1"],
 body[data-page="case2"] {
     max-width: 960px;
@@ -324,7 +319,6 @@ body[data-page="case2"]>h2 {
     margin: 2rem 0 0.85rem;
 }
 
-/* ===== Case Briefing ===== */
 .summary {
     background: var(--bg-surface);
     border: 1px solid var(--border);
@@ -347,7 +341,7 @@ body[data-page="case2"]>h2 {
     font-style: italic;
 }
 
-/* ===== Interactive Zoomable Schema ===== */
+
 .schema-grid {
     background: var(--bg-surface);
     border: 1px solid var(--border);
@@ -378,7 +372,7 @@ body[data-page="case2"]>h2 {
     transform: scale(2);
 }
 
-/* ===== Investigation Terminal ===== */
+
 #queryBox {
     width: 100%;
     min-height: 130px;
@@ -439,7 +433,6 @@ body[data-page="case2"]>h2 {
     transform: scale(0.97);
 }
 
-/* ===== SQL Query Results Table ===== */
 #result {
     margin-top: 1.25rem;
     background: var(--bg-surface);

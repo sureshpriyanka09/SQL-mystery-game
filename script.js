@@ -1,6 +1,3 @@
-/* =====================================================================
-   1. INDEX.HTML — Case 1 Navigation & Case 2 Password Unlock
-   ===================================================================== */
 const story1Card = document.getElementById('story1-card');
 if (story1Card) {
     story1Card.addEventListener('click', () => {
@@ -54,10 +51,6 @@ if (zoomBox) {
         img.style.transformOrigin = 'center center';
     });
 }
-
-/* =====================================================================
-   3. CASE PAGES — sql.js Database Engine & Terminal
-   ===================================================================== */
 const queryBox = document.getElementById('queryBox');
 const executeBtn = document.getElementById('execute-btn');
 const resetBtn = document.getElementById('reset-btn');
